@@ -2,6 +2,7 @@
   "name": "project-astxik",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://gor-mirzakhanyan2005.github.io/Astxik",
   "dependencies": {
     "@supabase/supabase-js": "^2.50.0",
     "@tanstack/react-query": "^5.80.10",
@@ -18,8 +19,7 @@
     "react-scripts": "5.0.1",
     "supabase": "^2.26.9",
     "uuidv4": "^6.2.13",
-    "web-vitals": "^2.1.4",
-    "homepage": "https://gor-mirzakhanyan2005.github.io/my-react-website"
+    "web-vitals": "^2.1.4"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -46,5 +46,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }

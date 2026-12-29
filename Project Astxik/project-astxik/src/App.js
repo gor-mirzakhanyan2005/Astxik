@@ -40,7 +40,7 @@ function App() {
   return (
     <AuthProvider>
       <CartContext.Provider value={{ cart, setCart }}>
-        <BrowserRouter>
+        <BrowserRouter basename="/Astxik">
           <Routes>
             <Route path="/home" element={<Home />}></Route>
             <Route path="/" element={<Login />}></Route>
